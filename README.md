@@ -100,6 +100,4 @@ Simpan hasil ke Drive, karena file di Colab hilang saat sesi berakhir:
 Catatan:
 - Jangan jalankan `pip install -r requirements.txt` di Colab.
 - `train.py` tidak perlu dijalankan, model sudah ada di `models/`.
-- Langkah Colab ini belum diuji. Jika muncul error, kirim pesan errornya ke grup.
-=======
->>>>>>> 149f14b84c6c1798d8e4f9fc8fea3d11a42a557e
+- Langkah Colab ini belum diuji. Jika muncul error, report atau tanya
