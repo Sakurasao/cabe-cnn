@@ -11,7 +11,6 @@ conda install -c conda-forge cudatoolkit=11.2 cudnn=8.1.0 -y
 pip install -r requirements.txt
 python -c "import tensorflow as tf; print(tf.config.list_physical_devices('GPU'))"
 ```
-Harus muncul 1 GPU. Jika `[]`, jangan lanjut training dulu.
 
 ## Dataset
 Unduh https://www.kaggle.com/datasets/ravindubandara3002/chilli-plant-diseases-dataset
@@ -38,6 +37,7 @@ Model terlatih ada di `models/`. Jika `cabe_cnn.h5` dan `classes.json` tersedia,
 - Tahap 1 melatih lapisan akhir saja. Tahap 2 (fine-tuning) membuka 30 lapisan terakhir dengan learning rate kecil.
 - Train untuk belajar, valid untuk memilih model terbaik, test hanya untuk nilai akhir.
 - Accuracy = porsi benar. Precision = dari yang ditebak kelas X, berapa yang benar. Recall = dari semua X asli, berapa yang ketemu. F1 = gabungan keduanya.
+<<<<<<< HEAD
 
 ## Hasil
 Akurasi test 96,7% (908 gambar), macro F1 0,959. Belum diuji dengan foto dari luar dataset.
@@ -101,3 +101,5 @@ Catatan:
 - Jangan jalankan `pip install -r requirements.txt` di Colab.
 - `train.py` tidak perlu dijalankan, model sudah ada di `models/`.
 - Langkah Colab ini belum diuji. Jika muncul error, kirim pesan errornya ke grup.
+=======
+>>>>>>> 149f14b84c6c1798d8e4f9fc8fea3d11a42a557e
