@@ -1,0 +1,14 @@
+                             precision    recall  f1-score   support
+
+          Chilli __Whitefly     0.9733    0.9865    0.9799        74
+         Chilli __Yellowish     0.9836    0.9091    0.9449        66
+         Chilli__Anthracnos     0.8611    0.9688    0.9118        64
+        Chilli__Damping_Off     1.0000    1.0000    1.0000        24
+    Chilli__Leaf_Curl_Virus     0.9000    0.9000    0.9000        70
+          Chilli__Leaf_Spot     0.9733    0.9733    0.9733        75
+Chilli__Veinal_Mottle_Virus     0.9923    1.0000    0.9961       257
+           Chilli___healthy     0.9779    0.9568    0.9673       278
+
+                   accuracy                         0.9670       908
+                  macro avg     0.9577    0.9618    0.9592       908
+               weighted avg     0.9680    0.9670    0.9671       908
